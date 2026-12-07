@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/webp" href="../images/mtc_logo_icon.webp">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Join a group on MindTheClub</title>
+
+    <meta property="og:title" content="Join a group on MindTheClub">
+    <meta property="og:description" content="You're invited to a group on MindTheClub, a private, peer-to-peer messenger: messages travel directly between devices, never through a server. Install the app to join.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.mindtheclub.com/join/">
+    <meta property="og:image" content="https://www.mindtheclub.com/images/mtc_logo_og.png?v=2">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="MindTheClub, peer-to-peer messenger with no company servers">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Join a group on MindTheClub">
+    <meta name="twitter:description" content="You're invited to a group on MindTheClub, a private, peer-to-peer messenger: messages travel directly between devices, never through a server. Install the app to join.">
+    <meta name="twitter:image" content="https://www.mindtheclub.com/images/mtc_logo_og.png?v=2">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .add-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 60px 20px 80px;
+            text-align: center;
+            min-height: 80vh;
+        }
+        .add-icon { width: 96px; height: 96px; margin-bottom: 24px; }
+        .add-title {
+            font-size: 2.2em; font-weight: bold; color: #1c1c1e; margin-bottom: 16px;
+        }
+        .add-title .name { color: #007aff; }
+        .add-text {
+            font-size: 1.15em; color: #6c6c70; line-height: 1.7;
+            margin-bottom: 36px; max-width: 480px; margin-left: auto; margin-right: auto;
+        }
+        .add-cta { margin-bottom: 24px; }
+    </style>
+</head>
+<body>
+
+    <div class="add-container">
+        <img src="../images/mtc_logo_icon.webp" alt="MindTheClub" class="add-icon">
+
+        <h1 class="add-title" id="title">Join a group on MindTheClub</h1>
+
+        <p class="add-text">
+            Install MindTheClub to join. When setup is done you are in the group straight away, and its members will see your name and photo. MindTheClub is a private, peer-to-peer messenger: messages travel directly between devices, never through a server.
+        </p>
+
+        <div class="add-cta">
+            <a href="../go-play.html" class="gp-badge" aria-label="Get it on Google Play">
+                <img src="../images/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
+            </a>
+        </div>
+
+        <div class="back-link-container">
+            <a href="../index.html" class="back-link">← Learn more about MindTheClub</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p><a href="../privacy-policy.html">Privacy Policy &amp; Fair Use Policy</a></p>
+        <p class="trademark-notice">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </footer>
+
+    <script>
+        (function () {
+            // n = group name, i = who invited. Shown as text only, never as markup.
+            var params = new URLSearchParams(location.search);
+            var group = (params.get('n') || '').slice(0, 60);
+            var inviter = (params.get('i') || '').slice(0, 40);
+            if (!group) return;
+            var title = document.getElementById('title');
+            title.textContent = '';
+            var name = document.createElement('span');
+            name.className = 'name';
+            name.textContent = group;
+            if (inviter) {
+                title.appendChild(document.createTextNode(inviter + ' invited you to '));
+            } else {
+                title.appendChild(document.createTextNode('Join '));
+            }
+            title.appendChild(name);
+            document.title = 'Join ' + group + ' on MindTheClub';
+        })();
+    </script>
+
+    <script>
+        (function () {
+            // Carry the group invite (g/n/i) through to the Play redirect, so for a visitor who
+            // doesn't have the app yet it rides along as the Play Install Referrer and the app
+            // joins the group right after onboarding. (Visitors who already have the app never
+            // reach this page: Android App Links opens the app directly.)
+            var search = location.search;
+            if (search && search.length > 1) {
+                var badge = document.querySelector('.add-cta a.gp-badge');
+                if (badge) badge.setAttribute('href', '../go-play.html' + search);
+            }
+        })();
+    </script>
+
+    <script src="../utm-tracker.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cc3c26fd54f744b78502b8d82fb9e520"}'></script><!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
