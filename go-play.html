@@ -28,9 +28,9 @@
             var params = new URLSearchParams(window.location.search);
             // n/u/b/f carry an MindTheClub invite (inviter's profile) for deferred
             // contact acquisition; g/n/i a group invite (group id, group name, inviter) from
-            // /join; the utm_* keys are for install attribution. All are bundled into the
-            // Play Install Referrer.
-            var referrerKeys = ['n','u','b','f','g','i','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+            // /join; c/n a club invite (club id, club name) from /club; the utm_* keys are for
+            // install attribution. All are bundled into the Play Install Referrer.
+            var referrerKeys = ['n','u','b','f','g','i','c','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
             var referrer = [];
             referrerKeys.forEach(function(k) {
                 if (params.has(k)) referrer.push(k + '=' + encodeURIComponent(params.get(k)));
