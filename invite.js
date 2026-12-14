@@ -17,6 +17,8 @@
 (function () {
     var SITE = 'https://www.mindtheclub.com/';
     var APP_PACKAGE = 'com.bolimot.mindtheclub';
+    // The preview cards the app uploads when a group or club link is shared (k in the link).
+    var CARDS = 'https://firebasestorage.googleapis.com/v0/b/mindtheclub-new.firebasestorage.app/o/cards%2F';
     var LANGS = ['en', 'de', 'es', 'fr', 'id', 'it', 'pl', 'pt'];
 
     // {name}, {group}, {club} are shown highlighted; {inviter} as plain text.
@@ -340,6 +342,22 @@
     if (backLink) {
         backLink.textContent = '← ' + t.learnMore;
         backLink.setAttribute('href', home);
+    }
+
+    // ---- The group or club's own card ----
+    // The picture the sharing phone drew (picture, name, description, members) and Facebook & co.
+    // show under the link, here in place of the logo, so the visitor lands on what they saw. No
+    // card, or one that does not load: the logo stays.
+    var cardId = query.get('k') || '';
+    var logo = document.querySelector('.add-icon');
+    if (hasInvite && kind !== 'add' && logo && /^[0-9a-f]{32}$/.test(cardId)) {
+        var card = new Image();
+        card.className = 'invite-card';
+        card.alt = name;
+        card.width = 1200;
+        card.height = 630;
+        card.onload = function () { logo.parentNode.replaceChild(card, logo); };
+        card.src = CARDS + cardId + '.jpg?alt=media';
     }
 
     // ---- The device ----

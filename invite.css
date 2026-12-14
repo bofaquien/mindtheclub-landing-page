@@ -74,3 +74,14 @@
     font-weight: bold;
     color: #1c1c1e;
 }
+
+/* The group or club's own card, in place of the logo (invite.js, k in the link). */
+.invite-card {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: 0 auto 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
