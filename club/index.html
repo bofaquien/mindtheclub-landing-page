@@ -20,6 +20,7 @@
     <meta name="twitter:description" content="You're invited to a club on MindTheClub, a private, peer-to-peer messenger: messages travel directly between devices, never through a server. Install the app to join.">
     <meta name="twitter:image" content="https://www.mindtheclub.com/images/mtc_logo_og.png?v=2">
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../invite.css">
     <style>
         .add-container {
             max-width: 600px;
@@ -40,14 +41,14 @@
         .add-cta { margin-bottom: 24px; }
     </style>
 </head>
-<body>
+<body data-invite="club">
 
     <div class="add-container">
         <img src="../images/mtc_logo_icon.webp" alt="MindTheClub" class="add-icon">
 
         <h1 class="add-title" id="title">Join a club on MindTheClub</h1>
 
-        <p class="add-text">
+        <p class="add-text" id="inviteText">
             Install MindTheClub to join. When setup is done you are in the club straight away, and its members will see your name and photo. Nobody is added to your contacts unless you accept their request. MindTheClub is a private, peer-to-peer messenger: messages travel directly between devices, never through a server.
         </p>
 
@@ -56,6 +57,17 @@
                 <img src="../images/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
             </a>
         </div>
+
+        <p class="invite-open" id="inviteOpen" hidden><a id="inviteOpenLink" href="../go-play.html"></a></p>
+
+        <div class="invite-qr" id="inviteQr" hidden>
+            <div class="invite-qr-code" id="inviteQrCode"></div>
+            <p class="invite-qr-title" id="inviteQrTitle"></p>
+            <p class="invite-qr-hint" id="inviteQrHint"></p>
+            <a class="invite-qr-more" id="inviteQrMore" href="../index.html"></a>
+        </div>
+
+        <p class="invite-ios" id="inviteIos" hidden></p>
 
         <div class="back-link-container">
             <a href="../index.html" class="back-link">← Learn more about MindTheClub</a>
@@ -67,50 +79,8 @@
         <p class="trademark-notice">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </footer>
 
-    <script>
-        (function () {
-            // n = club name. Shown as text only, never as markup.
-            var params = new URLSearchParams(location.search);
-            var club = (params.get('n') || '').slice(0, 60);
-            if (!club) return;
-            var title = document.getElementById('title');
-            title.textContent = '';
-            var name = document.createElement('span');
-            name.className = 'name';
-            name.textContent = club;
-            title.appendChild(document.createTextNode('Join '));
-            title.appendChild(name);
-            document.title = 'Join ' + club + ' on MindTheClub';
-        })();
-    </script>
-
-    <script>
-        (function () {
-            // Carry the club invite (c/n) through to the Play redirect, so for a visitor who
-            // doesn't have the app yet it rides along as the Play Install Referrer and the app
-            // joins the club right after onboarding.
-            var search = location.search;
-            if (!search || search.length < 2) return;
-            var badge = document.querySelector('.add-cta a.gp-badge');
-            if (!badge) return;
-            var playPage = new URL('../go-play.html' + search, location.href).href;
-            badge.setAttribute('href', playPage);
-
-            // Android only: the same badge first tries to open MindTheClub on this club. It
-            // matters for visitors who already have the app but landed here anyway, because
-            // the link was opened inside another app's browser (Facebook, Instagram) where
-            // App Links do not fire. With the app installed it opens the "Join" window; without
-            // it Android follows browser_fallback_url, the same Play redirect as above.
-            var club = new URLSearchParams(search).get('c') || '';
-            if (/Android/i.test(navigator.userAgent) && /^[A-Za-z0-9_-]{1,100}$/.test(club)) {
-                badge.setAttribute('href',
-                    'intent://www.mindtheclub.com/club' + search +
-                    '#Intent;scheme=https;package=com.bolimot.mindtheclub;' +
-                    'S.browser_fallback_url=' + encodeURIComponent(playPage) + ';end');
-            }
-        })();
-    </script>
-
+    <script src="../qrcode.js"></script>
+    <script src="../invite.js"></script>
     <script src="../utm-tracker.js" defer></script>
     <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cc3c26fd54f744b78502b8d82fb9e520"}'></script><!-- End Cloudflare Web Analytics -->
 

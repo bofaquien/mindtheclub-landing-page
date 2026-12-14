@@ -31,6 +31,8 @@
       if (href.indexOf('mailto:') === 0) return;
       if (href.indexOf('tel:') === 0) return;
       if (href.indexOf('#') === 0) return;
+      // Any other scheme (the invite pages' intent: link that opens the app): left as it is.
+      if (/^[a-z][a-z0-9+.-]*:/i.test(href) && !/^https?:/i.test(href)) return;
       // External link that is not our domain → skip
       if (href.indexOf('http') === 0 && href.indexOf('mindtheclub.com') === -1) return;
 

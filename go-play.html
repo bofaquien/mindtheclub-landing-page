@@ -26,6 +26,19 @@
         (function() {
             var BASE = 'https://play.google.com/store/apps/details?id=com.bolimot.mindtheclub';
             var params = new URLSearchParams(window.location.search);
+            // No invite in the link (a Play button elsewhere on the site): the one an invite page
+            // remembered in this browser during the last week, so a visitor who read the site
+            // before installing still joins (invite.js).
+            if (!params.has('u') && !params.has('g') && !params.has('c')) {
+                try {
+                    var saved = JSON.parse(localStorage.getItem('mtc_invite') || 'null');
+                    if (saved && typeof saved.q === 'string' && Date.now() - saved.t < 7 * 24 * 3600 * 1000) {
+                        new URLSearchParams(saved.q).forEach(function (v, k) {
+                            if (!params.has(k)) params.set(k, v);
+                        });
+                    }
+                } catch (e) {}
+            }
             // n/u/b/f carry an MindTheClub invite (inviter's profile) for deferred
             // contact acquisition; g/n/i a group invite (group id, group name, inviter) from
             // /join; c/n a club invite (club id, club name) from /club; the utm_* keys are for
