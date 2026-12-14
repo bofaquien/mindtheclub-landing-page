@@ -75,7 +75,7 @@
     color: #1c1c1e;
 }
 
-/* The group or club's own card, in place of the logo (invite.js, k in the link). */
+/* The club's own card, in place of the logo (invite.js, k in the link). */
 .invite-card {
     display: block;
     width: 100%;
