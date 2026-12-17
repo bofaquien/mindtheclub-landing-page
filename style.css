@@ -321,7 +321,8 @@ body {
     margin-top: 40px;
 }
 
-.features-section--calls .features-image {
+.features-section--calls .features-image,
+.features-section--clubs .features-image {
     margin-top: 45px;
 }
 
