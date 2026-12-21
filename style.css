@@ -225,7 +225,7 @@ body {
 
 .features-section {
     background-color: #ffffff;
-    padding: 100px 20px;
+    padding: 46px 20px; /* two of these plus the h2 top margin make about 130px between sections */
     width: 100%;
 }
 
@@ -403,6 +403,14 @@ body {
     .contact-button {
         padding: 8px 14px;
         font-size: 0.8em;
+    }
+
+    .features-section {
+        padding: 30px 20px; /* about 90px between sections */
+    }
+
+    .features-container {
+        gap: 20px; /* keeps the picture closer to its own text than to the next section */
     }
 
     .features-text h2 {
