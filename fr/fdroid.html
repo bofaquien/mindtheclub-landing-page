@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sans services Google | MindTheClub</title>
 
-    <meta name="description" content="MindTheClub pour les téléphones sans services Google : installation depuis notre propre dépôt F-Droid, notifications via UnifiedPush et mises à jour comme pour toute autre application.">
+    <meta name="description" content="MindTheClub pour les téléphones sans services Google : installation depuis notre propre dépôt F-Droid, notifications sans rien de Google et mises à jour comme pour toute autre application.">
 
     <link rel="stylesheet" href="../style.css">
 
@@ -48,7 +48,7 @@
 
         <div class="wp-section">
             <h2>Ce que nous utilisons de Google, et pourquoi</h2>
-            <p>Les notifications de cette version ne passent pas par Firebase. Elles utilisent UnifiedPush, avec le distributeur de votre choix : rien de Google n’est nécessaire pour réveiller l’application.</p>
+            <p>Les notifications de cette version ne passent pas par Firebase. L’application garde sa propre connexion à notre serveur push, qui utilise ntfy, un logiciel libre : rien de Google n’est nécessaire pour la réveiller. Ce serveur ne voit que des signaux chiffrés, jamais vos messages.</p>
             <p>Ce qui reste, c’est Firestore, et la raison tient à l’interopérabilité. Les personnes qui utilisent cette version et celles qui utilisent la version Play forment un seul réseau : elles se trouvent grâce à un annuaire d’identités commun. Si cette version avait son propre annuaire, les deux moitiés ne pourraient plus se parler, et MindTheClub perdrait son sens.</p>
             <p>Cet annuaire n’est qu’un espace de stockage. Il contient qui vous êtes et comment joindre votre téléphone. Les messages, les photos, les fichiers et les appels n’y passent jamais : ils vont directement d’un téléphone à l’autre.</p>
         </div>
@@ -61,7 +61,7 @@
                     <code class="fdroid-address">https://fdroid.mindtheclub.com/repo</code>
                 </li>
                 <li>Installez MindTheClub depuis le client.</li>
-                <li>Pour les notifications, installez un distributeur UnifiedPush comme ntfy, présent dans le catalogue officiel F-Droid. Sans lui l’application fonctionne quand même, mais elle ne reçoit que lorsqu’elle est ouverte.</li>
+                <li>Ouvrez-la, et c’est tout : les messages et les appels arrivent sans rien installer d’autre. Android affiche une petite notification fixe tant que l’application est à l’écoute, c’est normal.</li>
             </ol>
         </div>
 

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Senza servizi Google | MindTheClub</title>
 
-    <meta name="description" content="MindTheClub per telefoni senza servizi Google: si installa dal nostro repository F-Droid, con le notifiche su UnifiedPush e gli aggiornamenti come per qualsiasi altra App.">
+    <meta name="description" content="MindTheClub per telefoni senza servizi Google: si installa dal nostro repository F-Droid, con notifiche che non hanno bisogno di niente di Google e aggiornamenti come per qualsiasi altra App.">
 
     <link rel="stylesheet" href="../style.css">
 
@@ -48,7 +48,7 @@
 
         <div class="wp-section">
             <h2>Cosa usiamo di Google, e perché</h2>
-            <p>Le notifiche di questa versione non passano da Firebase. Usano UnifiedPush, con il distributore che scegli tu, quindi per svegliare l’App non serve niente di Google.</p>
+            <p>Le notifiche di questa versione non passano da Firebase. L’App tiene aperta da sola una connessione con il nostro server push, che usa ntfy, un software libero, quindi per svegliarla non serve niente di Google. Quel server vede solo segnali cifrati, mai i tuoi messaggi.</p>
             <p>Resta Firestore, e il motivo è l’interoperabilità. Chi usa questa versione e chi usa quella di Google Play sono un’unica rete: si trovano attraverso un solo elenco di identità condiviso. Se questa versione avesse un elenco suo, le due metà non potrebbero parlarsi, e il senso di MindTheClub andrebbe perso.</p>
             <p>Quell’elenco è solo archivio, niente altro. Contiene chi sei e come raggiungere il tuo telefono. Messaggi, foto, file e chiamate non lo toccano mai: viaggiano dritti da un telefono all’altro.</p>
         </div>
@@ -61,7 +61,7 @@
                     <code class="fdroid-address">https://fdroid.mindtheclub.com/repo</code>
                 </li>
                 <li>Installa MindTheClub dal client.</li>
-                <li>Per le notifiche, installa un distributore UnifiedPush come ntfy, che sta nel catalogo ufficiale di F-Droid. Senza, l’App funziona lo stesso, ma riceve solo mentre è aperta.</li>
+                <li>Aprila, ed è tutto: messaggi e chiamate arrivano senza installare altro. Android mostra una piccola notifica fissa mentre l’App è in ascolto, è normale.</li>
             </ol>
         </div>
 

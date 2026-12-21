@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sem serviços Google | MindTheClub</title>
 
-    <meta name="description" content="MindTheClub para telemóveis sem serviços Google: instala-se a partir do nosso repositório F-Droid, com notificações por UnifiedPush e atualizações como em qualquer outra aplicação.">
+    <meta name="description" content="MindTheClub para telemóveis sem serviços Google: instala-se a partir do nosso repositório F-Droid, com notificações que não precisam de nada da Google e atualizações como em qualquer outra aplicação.">
 
     <link rel="stylesheet" href="../style.css">
 
@@ -48,7 +48,7 @@
 
         <div class="wp-section">
             <h2>O que usamos da Google, e porquê</h2>
-            <p>As notificações desta versão não passam pelo Firebase. Usam UnifiedPush, com o distribuidor que escolher, por isso não é preciso nada da Google para acordar a aplicação.</p>
+            <p>As notificações desta versão não passam pelo Firebase. A aplicação mantém a sua própria ligação ao nosso servidor push, que usa o ntfy, software livre, por isso não é preciso nada da Google para a acordar. Esse servidor só vê sinais cifrados, nunca as suas mensagens.</p>
             <p>O que fica é o Firestore, e a razão é a interoperabilidade. Quem usa esta versão e quem usa a versão da Play são uma só rede: encontram-se através de um único diretório de identidades partilhado. Se esta versão tivesse um diretório próprio, as duas metades não conseguiriam falar uma com a outra, e o sentido do MindTheClub perdia-se.</p>
             <p>Esse diretório é apenas armazenamento, mais nada. Guarda quem é e como chegar ao seu telemóvel. Mensagens, fotografias, ficheiros e chamadas nunca lhe tocam: vão diretamente de um telemóvel para o outro.</p>
         </div>
@@ -61,7 +61,7 @@
                     <code class="fdroid-address">https://fdroid.mindtheclub.com/repo</code>
                 </li>
                 <li>Instale o MindTheClub a partir do cliente.</li>
-                <li>Para as notificações, instale um distribuidor UnifiedPush como o ntfy, que está no catálogo oficial do F-Droid. Sem ele a aplicação continua a funcionar, mas só recebe enquanto estiver aberta.</li>
+                <li>Abra-a, e é tudo: as mensagens e as chamadas chegam sem instalar mais nada. O Android mostra uma pequena notificação fixa enquanto a aplicação está à escuta, é normal.</li>
             </ol>
         </div>
 

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Without Google services | MindTheClub</title>
 
-    <meta name="description" content="MindTheClub for phones without Google services: install it from our own F-Droid repository, with notifications over UnifiedPush and updates like any other app.">
+    <meta name="description" content="MindTheClub for phones without Google services: install it from our own F-Droid repository, with notifications that need nothing from Google and updates like any other app.">
 
     <link rel="stylesheet" href="style.css">
 
@@ -48,7 +48,7 @@
 
         <div class="wp-section">
             <h2>What we use of Google, and why</h2>
-            <p>Notifications on this build do not go through Firebase. They use UnifiedPush, with the distributor you choose, so nothing Google is needed to wake the app.</p>
+            <p>Notifications on this build do not go through Firebase. The app keeps its own connection to our push server, which runs ntfy, free software, so nothing Google is needed to wake it. That server only sees encrypted signals, never your messages.</p>
             <p>What stays is Firestore, and the reason is interoperability. People using this build and people using the Play build are one single network: they find each other through one shared directory of identities. If this build had a directory of its own, the two halves could not talk to each other, and the point of MindTheClub would be lost.</p>
             <p>That directory is storage and nothing else. It holds who you are and how to reach your phone. Messages, photos, files and calls never touch it: they travel straight from one phone to the other.</p>
         </div>
@@ -61,7 +61,7 @@
                     <code class="fdroid-address">https://fdroid.mindtheclub.com/repo</code>
                 </li>
                 <li>Install MindTheClub from the client.</li>
-                <li>For notifications, install a UnifiedPush distributor such as ntfy, which is in the official F-Droid catalogue. Without one the app still works, but it only receives while it is open.</li>
+                <li>Open it, and that is all: messages and calls arrive with nothing else to install. Android shows a small fixed notification while the app is listening, which is normal.</li>
             </ol>
         </div>
 

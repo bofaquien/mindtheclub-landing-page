@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tanpa layanan Google | MindTheClub</title>
 
-    <meta name="description" content="MindTheClub untuk ponsel tanpa layanan Google: dipasang dari repositori F-Droid kami, dengan notifikasi lewat UnifiedPush dan pembaruan seperti aplikasi lain.">
+    <meta name="description" content="MindTheClub untuk ponsel tanpa layanan Google: dipasang dari repositori F-Droid kami, dengan notifikasi yang tidak membutuhkan apa pun dari Google dan pembaruan seperti aplikasi lain.">
 
     <link rel="stylesheet" href="../style.css">
 
@@ -48,7 +48,7 @@
 
         <div class="wp-section">
             <h2>Apa yang kami pakai dari Google, dan mengapa</h2>
-            <p>Notifikasi pada versi ini tidak lewat Firebase. Semuanya memakai UnifiedPush, dengan distributor pilihan Anda, jadi tidak ada komponen Google yang dibutuhkan untuk membangunkan aplikasi.</p>
+            <p>Notifikasi pada versi ini tidak lewat Firebase. Aplikasi menjaga koneksinya sendiri ke server push kami, yang menjalankan ntfy, perangkat lunak bebas, jadi tidak ada komponen Google yang dibutuhkan untuk membangunkannya. Server itu hanya melihat sinyal terenkripsi, tidak pernah pesan Anda.</p>
             <p>Yang tersisa adalah Firestore, dan alasannya interoperabilitas. Pengguna versi ini dan pengguna versi Play adalah satu jaringan: mereka saling menemukan lewat satu direktori identitas bersama. Jika versi ini punya direktori sendiri, kedua sisi tidak bisa saling bicara, dan inti MindTheClub hilang.</p>
             <p>Direktori itu hanya penyimpanan, tidak lebih. Isinya siapa Anda dan cara menghubungi ponsel Anda. Pesan, foto, berkas dan panggilan tidak pernah melewatinya: semuanya berjalan langsung dari satu ponsel ke ponsel lain.</p>
         </div>
@@ -61,7 +61,7 @@
                     <code class="fdroid-address">https://fdroid.mindtheclub.com/repo</code>
                 </li>
                 <li>Pasang MindTheClub dari klien tersebut.</li>
-                <li>Untuk notifikasi, pasang distributor UnifiedPush seperti ntfy, yang ada di katalog resmi F-Droid. Tanpa itu aplikasi tetap berjalan, tetapi hanya menerima selama terbuka.</li>
+                <li>Buka aplikasinya, dan selesai: pesan dan panggilan masuk tanpa perlu memasang apa pun lagi. Android menampilkan notifikasi kecil yang tetap ada selama aplikasi siap menerima, itu normal.</li>
             </ol>
         </div>
 

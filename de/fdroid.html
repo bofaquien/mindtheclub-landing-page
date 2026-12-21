@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ohne Google-Dienste | MindTheClub</title>
 
-    <meta name="description" content="MindTheClub für Handys ohne Google-Dienste: Installation aus unserem eigenen F-Droid-Repository, Benachrichtigungen über UnifiedPush und Updates wie bei jeder anderen App.">
+    <meta name="description" content="MindTheClub für Handys ohne Google-Dienste: Installation aus unserem eigenen F-Droid-Repository, Benachrichtigungen ganz ohne Google und Updates wie bei jeder anderen App.">
 
     <link rel="stylesheet" href="../style.css">
 
@@ -48,7 +48,7 @@
 
         <div class="wp-section">
             <h2>Was wir von Google nutzen, und warum</h2>
-            <p>Die Benachrichtigungen dieser Version laufen nicht über Firebase. Sie nutzen UnifiedPush mit dem Verteiler, den du selbst wählst, es braucht also nichts von Google, um die App zu wecken.</p>
+            <p>Die Benachrichtigungen dieser Version laufen nicht über Firebase. Die App hält selbst eine Verbindung zu unserem Push-Server, auf dem die freie Software ntfy läuft, es braucht also nichts von Google, um sie zu wecken. Dieser Server sieht nur verschlüsselte Signale, nie deine Nachrichten.</p>
             <p>Geblieben ist Firestore, und der Grund heißt Interoperabilität. Wer diese Version nutzt und wer die Play-Version nutzt, bildet ein einziges Netz: Man findet sich über ein gemeinsames Verzeichnis der Identitäten. Hätte diese Version ein eigenes Verzeichnis, könnten die beiden Hälften nicht miteinander reden, und der Sinn von MindTheClub wäre dahin.</p>
             <p>Dieses Verzeichnis ist nur Ablage, sonst nichts. Es enthält, wer du bist und wie dein Handy erreichbar ist. Nachrichten, Fotos, Dateien und Anrufe berühren es nie: sie gehen direkt von einem Handy zum anderen.</p>
         </div>
@@ -61,7 +61,7 @@
                     <code class="fdroid-address">https://fdroid.mindtheclub.com/repo</code>
                 </li>
                 <li>Installiere MindTheClub über den Client.</li>
-                <li>Für Benachrichtigungen installiere einen UnifiedPush-Verteiler wie ntfy, der im offiziellen F-Droid-Katalog steht. Ohne ihn läuft die App weiter, empfängt aber nur, solange sie offen ist.</li>
+                <li>Öffne die App, und das war’s: Nachrichten und Anrufe kommen an, ohne dass du noch etwas installieren musst. Android zeigt eine kleine feste Benachrichtigung, solange die App empfangsbereit ist, das ist normal.</li>
             </ol>
         </div>
 

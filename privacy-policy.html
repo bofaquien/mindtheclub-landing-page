@@ -11,7 +11,7 @@
 
     <div class="privacy-container">
         <h1>Privacy Policy &amp; Fair Use Policy</h1>
-        <p><strong>Last Updated:</strong> December 17, 2026</p>
+        <p><strong>Last Updated:</strong> December 21, 2026</p>
         <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
         <p>By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy.</p>
 
@@ -62,6 +62,12 @@
                         <strong>Google Firebase:</strong> Used to host the routing directory and to deliver push wake-up notifications (Firebase Cloud Messaging). The directory holds only a randomly generated user identifier, a push-notification token, and a public key &mdash; it never contains your name, email address, phone number, contact list, or the content of your messages. Wake-up notifications carry no message content and use a sealed-sender design, so the identity of the person contacting you stays encrypted and is not visible to the push service. If You use clubs, Firebase also stores the information described under "<a href="#clubs">Clubs</a>". For more information, you can review the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a> information.
                     </li>
                     <li>
+                        <strong>Hetzner:</strong> Used only by the version of the Application for phones without Google services, which does not use Firebase Cloud Messaging. Its wake-up notifications go through a push server that We run ourselves on a machine rented from Hetzner in Finland. While Your Device is connected, this server sees its IP address, which We do not record, and a random channel name. The wake-up notifications carry no message content and are encrypted; they stay on the server for up to 7 days, so that a Device that was switched off can still receive them, and are then deleted. For more information, you can review the <a href="https://www.hetzner.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Hetzner Privacy Policy</a>.
+                    </li>
+                    <li>
+                        <strong>ntfy.sh:</strong> Used only by the same version of the Application, and only while Our own push server cannot be reached. This public service then receives the same encrypted wake-up notifications and sees Your Device's IP address. For more information, you can review the <a href="https://docs.ntfy.sh/privacy/" target="_blank" rel="noopener noreferrer">ntfy Privacy Policy</a>.
+                    </li>
+                    <li>
                         <strong>Formspree:</strong> Used only to deliver the messages You send Us through the contact form on our website, which can also be opened from the feedback link inside the Application. The form asks for a name, an email address and a message, and Formspree forwards them to Us so that We can reply. Using the form is entirely optional and is not needed to use the Service. For more information, you can review the <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree Privacy Policy</a>.
                     </li>
                     <li>
@@ -88,7 +94,7 @@
         <h3>Retention and Deletion of Your Data</h3>
         <p>We do not operate any server that stores, processes, or retains the <strong>content of Your communications</strong>. Messages, calls, images, files, and any other content You exchange are stored exclusively on Your own Device and on the Device of the person You communicate with. This content never reaches Us and there is no server-side copy for Us to retain, access, or delete.</p>
         <p>To make peer-to-peer delivery possible, a small amount of <strong>technical routing data</strong> is held in our directory, provided through Google Firebase. For each user this consists of a randomly generated user identifier, a push-notification token used to wake a sleeping Device, and a public key used to verify the identity of the other party and to encrypt connection setup information. Outside of clubs, We do not store Your name, email address, phone number, or any contact list against these identifiers. This data exists solely to route the wake-up signal to the correct Device and to let Your contacts verify Your key; it is the minimum required for the Service to function.</p>
-        <p><strong>Usage Data</strong> such as IP addresses is processed transiently by our Service Providers during the connection-setup phase and is not retained by Us on any infrastructure We control. For details of what those providers may process, see the "Sharing of Your Data" section.</p>
+        <p><strong>Usage Data</strong> such as IP addresses is processed transiently by our Service Providers during the connection-setup phase and, in the version of the Application for phones without Google services, by Our push server while Your Device is connected to it. It is not retained by Us on any infrastructure We control. For details of what those providers may process, see the "Sharing of Your Data" section.</p>
         <p>You retain full control over Your content: You can delete individual messages, media, and entire conversations from within the Application on Your own Device at any time. The technical routing data described above is pseudonymous, it is tied to a randomly generated identifier rather than to Your name, email address, or phone number, and on its own it identifies no one. It holds no personal profile for Us to access, export, or sell, and We have no means of linking it back to You. The exception is clubs: if You join one, Your name, bio and photo appear next to this identifier in that club. If You stop using the Service, its push-notification token is no longer refreshed and becomes invalid.</p>
 
         <h2>Infrastructure & Fair Use Policy</h2>
