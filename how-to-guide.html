@@ -56,6 +56,7 @@
                 <li><a href="#date-navigator">Date Navigator</a></li>
                 <li><a href="#delivery-status">Delivery Status</a></li>
                 <li><a href="#typing-indicators">Typing Indicators</a></li>
+                <li><a href="#disappearing">Disappearing Messages</a></li>
                 <li><a href="#sharing-to-app">Sharing to MindTheClub</a></li>
                 <li><a href="#bluetooth">Messaging Over Bluetooth</a></li>
                 <li><a href="#calls">Voice &amp; Video Calls</a></li>
@@ -72,6 +73,7 @@
                 <li><a href="#manage-club">Sharing, Managing and Leaving</a></li>
                 <li><a href="#contact-management">Contact Management</a></li>
                 <li><a href="#backup-restore">Backup &amp; Restore</a></li>
+                <li><a href="#clubby">Clubby, the AI Support</a></li>
                 <li><a href="#tips">Tips for Best Experience</a></li>
             </ul>
             <div class="back-link-container" style="margin-top: 24px;">
@@ -189,6 +191,15 @@
             <ol><li><strong>Pending</strong> &mdash; The message is queued and waiting to be delivered.</li><li><strong>Sent</strong> &mdash; The message has been dispatched.</li><li><strong>Delivered</strong> &mdash; The recipient's device has received the message.</li><li><strong>Seen</strong> &mdash; The recipient has opened the chat and viewed the message.</li></ol>
             <h3 id="typing-indicators">Typing Indicators</h3>
             <p>When your contact is typing, you'll see a typing indicator at the bottom of the chat. This works in both one-on-one and group conversations.</p>
+            <h3 id="disappearing">Disappearing Messages</h3>
+            <p>Turn this on in a chat, and every new message deletes itself from all the phones in that chat once the time you chose has passed.</p>
+            <ol><li>Open the chat and tap the three-dot menu.</li><li>Tap <strong>Disappearing messages</strong>.</li><li>Choose <strong>24 hours</strong>, <strong>7 days</strong> or <strong>90 days</strong>. <strong>Off</strong> turns the feature off again.</li><li>Tap <strong>Save</strong>. A line in the chat tells everyone about the change.</li></ol>
+            <p><strong>What disappears:</strong> Everything sent after it is turned on: text, photos, videos, voice messages and files. Messages already in the chat stay.</p>
+            <p><strong>When:</strong> The time starts when a message is sent, not when it is read, so an unread message disappears too.</p>
+            <p><strong>Who can change it:</strong> Either person in a one-to-one chat. In a group, only the admins.</p>
+            <p><strong>Photos, videos and files:</strong> The ones you receive in these chats stay inside the app instead of going to your phone's gallery. Disappearing messages are also left out of your backup.</p>
+            <p><strong>Where it is not available:</strong> In the chats with Clubby and the MindTheClub team, and in Note to myself.</p>
+            <div class="guide-note">Before the time is up, anyone in the chat can still save, forward or take a screenshot of a message. Everyone also needs an up-to-date version of MindTheClub: older versions keep the messages.</div>
         </section>
 
         <section class="guide-section" id="sharing-to-app">
@@ -259,6 +270,7 @@
             <h3 id="manage-club">Sharing, Managing and Leaving</h3>
             <p><strong>Share</strong>, on the club's card, sends its link through any app.</p>
             <p><strong>Show QR</strong>, in the three-dot menu, shows the code to scan in person.</p>
+            <p><strong>Share with a contact</strong>, in the three-dot menu, sends the club to up to three of your contacts as a card in your chat. They tap <strong>See club details</strong> to look at it, or <strong>Join club</strong> to join straight away.</p>
             <p><strong>Edit Club</strong> and <strong>Delete Club</strong> are for the owner. Deleting removes the club for all members and cannot be undone.</p>
             <p><strong>Leave club</strong> takes you off the member list. Contacts you added through the club stay in your contacts.</p>
             <p><strong>Report club</strong> appears when you open a club you have not joined. Use it for clubs that should not be there.</p>
@@ -286,8 +298,19 @@
             <ol><li>Open <strong>My Profile</strong> &rarr; tap the three-dot menu &rarr; <strong>Backup &amp; Restore</strong>.</li><li>Tap <strong>Backup</strong>.</li><li>Choose where to save the <code>.mtcbackup</code> file (device storage, Google Drive, etc.).</li><li>Set and confirm a <strong>password</strong> &mdash; your backup is encrypted with AES-256-GCM.</li><li>Optionally check <strong>Include messages</strong> to back up your full message history (contacts are always included).</li><li>Wait for the backup to complete.</li></ol>
             <h3>Restoring from a Backup</h3>
             <ol><li>Open <strong>Backup &amp; Restore</strong>.</li><li>Tap <strong>Restore</strong>.</li><li>Select your <code>.mtcbackup</code> file.</li><li>Enter the password you set during backup.</li><li>Wait for restoration to complete. The app re-syncs your connection credentials automatically.</li></ol>
-            <h3>Auto Backup</h3>
-            <p>Toggle <strong>Auto Backup</strong> on the Backup &amp; Restore screen to include your app data in your device's regular Android backups.</p>
+        </section>
+
+        <section class="guide-section" id="clubby">
+            <h2>Clubby, the AI Support</h2>
+            <p>Clubby is an AI assistant that answers your questions about using MindTheClub. You can also chat with it about anything else. It stays off until you turn it on.</p>
+            <h3 id="clubby-on">Turning Clubby On</h3>
+            <ol><li>From the contact list, tap the <strong>settings icon</strong> in the top toolbar to open <strong>Options</strong>.</li><li>Turn on <strong>Clubby, AI support</strong>.</li><li>Read how the chat works, then tap <strong>Turn on</strong>.</li></ol>
+            <p>Clubby now appears in your contact list. Open the chat and write your question in your own language. Clubby reads text only, and there is a limit on the number of messages per day.</p>
+            <p>To hide Clubby, turn the same switch off. Your conversation is kept and comes back when you turn it on again.</p>
+            <h3 id="clubby-privacy">Clubby and Your Privacy</h3>
+            <p>Clubby is the exception in MindTheClub: this chat is <strong>not peer-to-peer and not end-to-end encrypted</strong>. Your latest messages in it go to Cloudflare, which runs the AI. They are not kept after the reply, nor used to train AI.</p>
+            <p>Clubby never gets your name, your contacts or your MindTheClub ID, and it cannot see your other chats.</p>
+            <div class="guide-note">Clubby can make mistakes. Don't share sensitive personal information with it.</div>
         </section>
 
         <section class="guide-section" id="tips">

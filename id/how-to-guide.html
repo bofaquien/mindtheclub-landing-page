@@ -56,6 +56,7 @@
                 <li><a href="#date-navigator">Navigator Tanggal</a></li>
                 <li><a href="#delivery-status">Status Pengiriman</a></li>
                 <li><a href="#typing-indicators">Indikator Mengetik</a></li>
+                <li><a href="#disappearing">Pesan Sementara</a></li>
                 <li><a href="#sharing-to-app">Berbagi ke MindTheClub</a></li>
                 <li><a href="#bluetooth">Pesan lewat Bluetooth</a></li>
                 <li><a href="#calls">Panggilan Suara &amp; Video</a></li>
@@ -72,6 +73,7 @@
                 <li><a href="#manage-club">Membagikan, Mengelola, dan Keluar</a></li>
                 <li><a href="#contact-management">Manajemen Kontak</a></li>
                 <li><a href="#backup-restore">Cadangkan &amp; Pulihkan</a></li>
+                <li><a href="#clubby">Clubby, Dukungan AI</a></li>
                 <li><a href="#tips">Tips Pengalaman Terbaik</a></li>
             </ul>
             <div class="back-link-container" style="margin-top: 24px;">
@@ -189,6 +191,15 @@
             <ol><li><strong>Tertunda</strong> &mdash; Pesan dalam antrean menunggu dikirim.</li><li><strong>Terkirim</strong> &mdash; Pesan sudah dikirim.</li><li><strong>Tersampaikan</strong> &mdash; Perangkat penerima sudah menerima pesan.</li><li><strong>Dilihat</strong> &mdash; Penerima sudah membuka obrolan dan melihat pesan.</li></ol>
             <h3 id="typing-indicators">Indikator Mengetik</h3>
             <p>Saat kontakmu sedang mengetik, kamu akan melihat indikator mengetik di bagian bawah obrolan. Ini berfungsi di percakapan satu lawan satu maupun grup.</p>
+            <h3 id="disappearing">Pesan Sementara</h3>
+            <p>Aktifkan di sebuah obrolan, dan setiap pesan baru akan terhapus sendiri dari semua ponsel di obrolan itu setelah waktu yang kamu pilih berlalu.</p>
+            <ol><li>Buka obrolan dan ketuk menu tiga titik.</li><li>Ketuk <strong>Pesan sementara</strong>.</li><li>Pilih <strong>24 jam</strong>, <strong>7 hari</strong>, atau <strong>90 hari</strong>. <strong>Nonaktif</strong> mematikan fitur ini lagi.</li><li>Ketuk <strong>Simpan</strong>. Sebuah baris di obrolan memberi tahu semua orang tentang perubahan itu.</li></ol>
+            <p><strong>Yang menghilang:</strong> Semua yang dikirim setelah fitur diaktifkan: teks, foto, video, pesan suara, dan file. Pesan yang sudah ada di obrolan tetap ada.</p>
+            <p><strong>Kapan:</strong> Waktu dihitung sejak pesan dikirim, bukan sejak dibaca, jadi pesan yang belum dibaca pun ikut menghilang.</p>
+            <p><strong>Siapa yang bisa mengubahnya:</strong> Di obrolan pribadi, kedua orang. Di grup, hanya admin.</p>
+            <p><strong>Foto, video, dan file:</strong> Yang kamu terima di obrolan ini tetap berada di dalam aplikasi dan tidak masuk ke galeri ponsel. Pesan sementara juga tidak disertakan dalam cadanganmu.</p>
+            <p><strong>Di mana tidak tersedia:</strong> Di obrolan dengan Clubby dan tim MindTheClub, serta di Catatan untuk saya.</p>
+            <div class="guide-note">Sebelum waktunya habis, siapa pun di obrolan masih bisa menyimpan, meneruskan, atau mengambil tangkapan layar sebuah pesan. Semua orang juga perlu versi terbaru MindTheClub: versi lama tetap menyimpan pesannya.</div>
         </section>
 
         <section class="guide-section" id="sharing-to-app">
@@ -259,6 +270,7 @@
             <h3 id="manage-club">Membagikan, Mengelola, dan Keluar</h3>
             <p><strong>Bagikan</strong>, pada kartu klub, mengirim tautannya lewat aplikasi apa pun.</p>
             <p><strong>Tampilkan QR</strong>, di menu tiga titik, menampilkan kode untuk dipindai langsung.</p>
+            <p><strong>Bagikan ke kontak</strong>, di menu tiga titik, mengirim klub sebagai kartu di chat kepada hingga tiga kontakmu. Mereka mengetuk <strong>Lihat detail klub</strong> untuk melihatnya, atau <strong>Gabung ke klub</strong> untuk langsung bergabung.</p>
             <p><strong>Edit klub</strong> dan <strong>Hapus klub</strong> hanya untuk pemilik. Menghapus klub berlaku untuk semua anggota dan tidak dapat dibatalkan.</p>
             <p><strong>Keluar dari klub</strong> menghapusmu dari daftar anggota. Kontak yang kamu tambahkan melalui klub tetap tersimpan.</p>
             <p><strong>Laporkan klub</strong> muncul saat kamu membuka klub yang belum kamu ikuti. Gunakan untuk klub yang tidak semestinya ada di sana.</p>
@@ -286,8 +298,19 @@
             <ol><li>Buka <strong>Profil Saya</strong> &rarr; ketuk menu tiga titik &rarr; <strong>Cadangkan &amp; Pulihkan</strong>.</li><li>Ketuk <strong>Cadangkan</strong>.</li><li>Pilih tempat menyimpan file <code>.mtcbackup</code> (penyimpanan perangkat, Google Drive, dll.).</li><li>Atur dan konfirmasi <strong>kata sandi</strong> &mdash; cadanganmu dienkripsi dengan AES-256-GCM.</li><li>Centang opsional <strong>Sertakan pesan</strong> untuk mencadangkan seluruh riwayat pesanmu (kontak selalu disertakan).</li><li>Tunggu sampai pencadangan selesai.</li></ol>
             <h3>Memulihkan dari Cadangan</h3>
             <ol><li>Buka <strong>Cadangkan &amp; Pulihkan</strong>.</li><li>Ketuk <strong>Pulihkan</strong>.</li><li>Pilih file <code>.mtcbackup</code>-mu.</li><li>Masukkan kata sandi yang kamu atur saat mencadangkan.</li><li>Tunggu pemulihan selesai. Aplikasi menyinkronkan ulang kredensial koneksimu secara otomatis.</li></ol>
-            <h3>Cadangan Otomatis</h3>
-            <p>Aktifkan <strong>Cadangan Otomatis</strong> di layar Cadangkan &amp; Pulihkan untuk menyertakan data aplikasimu dalam cadangan Android rutin perangkatmu.</p>
+        </section>
+
+        <section class="guide-section" id="clubby">
+            <h2>Clubby, Dukungan AI</h2>
+            <p>Clubby adalah asisten AI yang menjawab pertanyaanmu tentang cara memakai MindTheClub. Kamu juga bisa mengobrol dengannya tentang hal lain. Clubby nonaktif sampai kamu mengaktifkannya.</p>
+            <h3 id="clubby-on">Mengaktifkan Clubby</h3>
+            <ol><li>Dari daftar kontak, ketuk <strong>ikon pengaturan</strong> di bilah atas untuk membuka <strong>Opsi</strong>.</li><li>Aktifkan <strong>Clubby, dukungan AI</strong>.</li><li>Baca cara kerja obrolannya, lalu ketuk <strong>Aktifkan</strong>.</li></ol>
+            <p>Clubby kini muncul di daftar kontakmu. Buka obrolannya dan tulis pertanyaanmu dalam bahasamu sendiri. Clubby hanya membaca teks, dan jumlah pesan per hari dibatasi.</p>
+            <p>Untuk menyembunyikan Clubby, matikan tombol yang sama. Percakapanmu tetap tersimpan dan kembali saat kamu mengaktifkannya lagi.</p>
+            <h3 id="clubby-privacy">Clubby dan Privasimu</h3>
+            <p>Clubby adalah pengecualian di MindTheClub: obrolan ini <strong>bukan peer-to-peer dan tidak terenkripsi end-to-end</strong>. Pesan terakhirmu di sana dikirim ke Cloudflare, tempat AI berjalan. Pesan itu tidak disimpan setelah dibalas dan tidak dipakai untuk melatih AI.</p>
+            <p>Clubby tidak pernah menerima nama, kontak, atau ID MindTheClub-mu, dan tidak bisa melihat obrolanmu yang lain.</p>
+            <div class="guide-note">Clubby bisa membuat kesalahan. Jangan bagikan informasi pribadi yang sensitif kepadanya.</div>
         </section>
 
         <section class="guide-section" id="tips">

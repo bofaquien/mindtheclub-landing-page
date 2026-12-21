@@ -299,6 +299,26 @@ body {
     margin: 0;
 }
 
+.feature-points {
+    list-style: disc;
+    margin: 10px 0 0 0;
+    padding-left: 20px;
+    color: #6c6c70;
+    line-height: 1.6;
+}
+
+.feature-points li {
+    margin-bottom: 8px;
+}
+
+.feature-points li:last-child {
+    margin-bottom: 0;
+}
+
+.feature-points strong {
+    color: #1c1c1e;
+}
+
 .features-image {
     flex: 1;
     max-width: 400px;

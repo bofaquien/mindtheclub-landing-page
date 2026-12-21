@@ -56,6 +56,7 @@
                 <li><a href="#date-navigator">Navigatore date</a></li>
                 <li><a href="#delivery-status">Stato di consegna</a></li>
                 <li><a href="#typing-indicators">Indicatore di digitazione</a></li>
+                <li><a href="#disappearing">Messaggi effimeri</a></li>
                 <li><a href="#sharing-to-app">Condividere su MindTheClub</a></li>
                 <li><a href="#bluetooth">Messaggi via Bluetooth</a></li>
                 <li><a href="#calls">Chiamate audio &amp; video</a></li>
@@ -72,6 +73,7 @@
                 <li><a href="#manage-club">Condividere, gestire e uscire</a></li>
                 <li><a href="#contact-management">Gestione contatti</a></li>
                 <li><a href="#backup-restore">Backup &amp; ripristino</a></li>
+                <li><a href="#clubby">Clubby, il supporto IA</a></li>
                 <li><a href="#tips">Consigli</a></li>
             </ul>
             <div class="back-link-container" style="margin-top: 24px;">
@@ -189,6 +191,15 @@
             <ol><li><strong>In attesa</strong> &mdash; Il messaggio è in coda in attesa di consegna.</li><li><strong>Inviato</strong> &mdash; Il messaggio è stato spedito.</li><li><strong>Consegnato</strong> &mdash; Il dispositivo del destinatario ha ricevuto il messaggio.</li><li><strong>Visto</strong> &mdash; Il destinatario ha aperto la chat e visto il messaggio.</li></ol>
             <h3 id="typing-indicators">Indicatore di digitazione</h3>
             <p>Quando il tuo contatto sta scrivendo, vedrai un indicatore di digitazione in fondo alla chat. Funziona sia nelle conversazioni uno a uno sia in quelle di gruppo.</p>
+            <h3 id="disappearing">Messaggi effimeri</h3>
+            <p>Attivali in una chat e ogni nuovo messaggio si cancella da solo da tutti i telefoni di quella chat, una volta passato il tempo che hai scelto.</p>
+            <ol><li>Apri la chat e tocca il menu con i tre puntini.</li><li>Tocca <strong>Messaggi effimeri</strong>.</li><li>Scegli <strong>24 ore</strong>, <strong>7 giorni</strong> o <strong>90 giorni</strong>. <strong>Disattivati</strong> spegne di nuovo la funzione.</li><li>Tocca <strong>Salva</strong>. Una riga nella chat avvisa tutti del cambiamento.</li></ol>
+            <p><strong>Cosa scompare:</strong> Tutto ciò che viene inviato dopo l'attivazione: testo, foto, video, messaggi vocali e file. I messaggi già presenti nella chat restano.</p>
+            <p><strong>Quando:</strong> Il tempo parte dall'invio del messaggio, non dalla lettura, quindi scompare anche un messaggio non ancora letto.</p>
+            <p><strong>Chi può cambiarlo:</strong> In una chat a due, entrambe le persone. In un gruppo, solo gli amministratori.</p>
+            <p><strong>Foto, video e file:</strong> Quelli che ricevi in queste chat restano dentro l'app e non finiscono nella galleria del telefono. I messaggi effimeri non entrano nemmeno nel tuo backup.</p>
+            <p><strong>Dove non è disponibile:</strong> Nelle chat con Clubby e con il team di MindTheClub, e in “Nota per me”.</p>
+            <div class="guide-note">Prima che il tempo scada, chiunque nella chat può ancora salvare o inoltrare un messaggio, o farne uno screenshot. Inoltre tutti devono avere una versione aggiornata di MindTheClub: le versioni vecchie conservano i messaggi.</div>
         </section>
 
         <section class="guide-section" id="sharing-to-app">
@@ -259,6 +270,7 @@
             <h3 id="manage-club">Condividere, gestire e uscire</h3>
             <p><strong>Condividi</strong>, sulla scheda del club, invia il suo link con qualsiasi app.</p>
             <p><strong>Mostra QR</strong>, nel menu con i tre puntini, mostra il codice da scansionare di persona.</p>
+            <p><strong>Condividi con un contatto</strong>, nel menu con i tre puntini, invia il club come scheda in chat a un massimo di tre tuoi contatti. Loro toccano <strong>Vedi dettagli del club</strong> per guardarlo, oppure <strong>Entra nel club</strong> per entrare subito.</p>
             <p><strong>Modifica club</strong> e <strong>Elimina club</strong> sono riservati al proprietario. L'eliminazione vale per tutti i membri e non si può annullare.</p>
             <p><strong>Esci dal club</strong> ti toglie dalla lista dei membri. I contatti aggiunti tramite il club restano nei tuoi contatti.</p>
             <p><strong>Segnala club</strong> compare quando apri un club a cui non sei iscritto. Usalo per i club che non dovrebbero stare lì.</p>
@@ -286,8 +298,19 @@
             <ol><li>Apri <strong>Il mio profilo</strong> &rarr; tocca il menu a tre puntini &rarr; <strong>Backup &amp; ripristino</strong>.</li><li>Tocca <strong>Backup</strong>.</li><li>Scegli dove salvare il file <code>.mtcbackup</code> (memoria del dispositivo, Google Drive, ecc.).</li><li>Imposta e conferma una <strong>password</strong> &mdash; il tuo backup è crittografato con AES-256-GCM.</li><li>Spunta facoltativamente <strong>Includi messaggi</strong> per salvare l'intera cronologia (i contatti sono sempre inclusi).</li><li>Attendi il completamento del backup.</li></ol>
             <h3>Ripristinare da un backup</h3>
             <ol><li>Apri <strong>Backup &amp; ripristino</strong>.</li><li>Tocca <strong>Ripristina</strong>.</li><li>Seleziona il tuo file <code>.mtcbackup</code>.</li><li>Inserisci la password impostata durante il backup.</li><li>Attendi il completamento del ripristino. L'app risincronizza automaticamente le tue credenziali di connessione.</li></ol>
-            <h3>Backup automatico</h3>
-            <p>Attiva il <strong>Backup automatico</strong> nella schermata Backup &amp; ripristino per includere i dati dell'app nei normali backup Android del tuo dispositivo.</p>
+        </section>
+
+        <section class="guide-section" id="clubby">
+            <h2>Clubby, il supporto IA</h2>
+            <p>Clubby è un assistente IA che risponde alle tue domande su come usare MindTheClub. Puoi anche chiacchierare con lui di qualsiasi altra cosa. Resta spento finché non lo attivi.</p>
+            <h3 id="clubby-on">Attivare Clubby</h3>
+            <ol><li>Dall'elenco contatti, tocca l'<strong>icona delle impostazioni</strong> nella barra in alto per aprire <strong>Opzioni</strong>.</li><li>Attiva <strong>Clubby, supporto IA</strong>.</li><li>Leggi come funziona la chat, poi tocca <strong>Attiva</strong>.</li></ol>
+            <p>Clubby compare ora nel tuo elenco contatti. Apri la chat e scrivi la tua domanda nella tua lingua. Clubby legge solo testo, e c'è un limite di messaggi al giorno.</p>
+            <p>Per nascondere Clubby, spegni lo stesso interruttore. La conversazione viene conservata e torna quando lo riattivi.</p>
+            <h3 id="clubby-privacy">Clubby e la tua privacy</h3>
+            <p>Clubby è l'eccezione in MindTheClub: questa chat <strong>non è peer-to-peer e non è crittografata end-to-end</strong>. I tuoi ultimi messaggi in questa chat vanno a Cloudflare, dove gira l'IA. Non vengono conservati dopo la risposta, né usati per addestrare IA.</p>
+            <p>Clubby non riceve mai il tuo nome, i tuoi contatti o il tuo ID MindTheClub, e non può vedere le tue altre chat.</p>
+            <div class="guide-note">Clubby può sbagliare. Non condividere con lui informazioni personali sensibili.</div>
         </section>
 
         <section class="guide-section" id="tips">

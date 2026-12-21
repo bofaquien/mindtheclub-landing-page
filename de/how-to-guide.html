@@ -56,6 +56,7 @@
                 <li><a href="#date-navigator">Datumsnavigator</a></li>
                 <li><a href="#delivery-status">Zustellstatus</a></li>
                 <li><a href="#typing-indicators">Tipp-Anzeige</a></li>
+                <li><a href="#disappearing">Selbstlöschende Nachrichten</a></li>
                 <li><a href="#sharing-to-app">In MindTheClub teilen</a></li>
                 <li><a href="#bluetooth">Nachrichten über Bluetooth</a></li>
                 <li><a href="#calls">Sprach- &amp; Videoanrufe</a></li>
@@ -72,6 +73,7 @@
                 <li><a href="#manage-club">Teilen, verwalten und verlassen</a></li>
                 <li><a href="#contact-management">Kontaktverwaltung</a></li>
                 <li><a href="#backup-restore">Sichern &amp; Wiederherstellen</a></li>
+                <li><a href="#clubby">Clubby, der KI-Support</a></li>
                 <li><a href="#tips">Tipps für das beste Erlebnis</a></li>
             </ul>
             <div class="back-link-container" style="margin-top: 24px;">
@@ -189,6 +191,15 @@
             <ol><li><strong>Ausstehend</strong> &mdash; Die Nachricht ist eingereiht und wartet auf Zustellung.</li><li><strong>Gesendet</strong> &mdash; Die Nachricht wurde abgeschickt.</li><li><strong>Zugestellt</strong> &mdash; Das Gerät des Empfängers hat die Nachricht erhalten.</li><li><strong>Gesehen</strong> &mdash; Der Empfänger hat den Chat geöffnet und die Nachricht gesehen.</li></ol>
             <h3 id="typing-indicators">Tipp-Anzeige</h3>
             <p>Wenn dein Kontakt gerade tippt, siehst du unten im Chat eine Tipp-Anzeige. Das funktioniert in Einzel- wie in Gruppenunterhaltungen.</p>
+            <h3 id="disappearing">Selbstlöschende Nachrichten</h3>
+            <p>Schalte sie in einem Chat ein, und jede neue Nachricht löscht sich nach der gewählten Zeit von allen Telefonen in diesem Chat.</p>
+            <ol><li>Öffne den Chat und tippe auf das Drei-Punkte-Menü.</li><li>Tippe auf <strong>Selbstlöschende Nachrichten</strong>.</li><li>Wähle <strong>24 Stunden</strong>, <strong>7 Tage</strong> oder <strong>90 Tage</strong>. <strong>Aus</strong> schaltet die Funktion wieder ab.</li><li>Tippe auf <strong>Speichern</strong>. Eine Zeile im Chat informiert alle über die Änderung.</li></ol>
+            <p><strong>Was verschwindet:</strong> Alles, was nach dem Einschalten gesendet wird: Text, Fotos, Videos, Sprachnachrichten und Dateien. Nachrichten, die schon im Chat sind, bleiben.</p>
+            <p><strong>Wann:</strong> Die Zeit läuft ab dem Senden, nicht ab dem Lesen. Auch eine ungelesene Nachricht verschwindet also.</p>
+            <p><strong>Wer es ändern kann:</strong> Im Einzelchat beide Personen, in einer Gruppe nur die Admins.</p>
+            <p><strong>Fotos, Videos und Dateien:</strong> Was du in diesen Chats erhältst, bleibt in der App und landet nicht in der Galerie deines Telefons. Selbstlöschende Nachrichten kommen auch nicht in dein Backup.</p>
+            <p><strong>Wo es nicht verfügbar ist:</strong> In den Chats mit Clubby und dem MindTheClub-Team und in „Notiz an mich“.</p>
+            <div class="guide-note">Bis die Zeit abgelaufen ist, kann jeder im Chat eine Nachricht noch speichern, weiterleiten oder einen Screenshot davon machen. Außerdem brauchen alle eine aktuelle Version von MindTheClub: Ältere Versionen behalten die Nachrichten.</div>
         </section>
 
         <section class="guide-section" id="sharing-to-app">
@@ -259,6 +270,7 @@
             <h3 id="manage-club">Teilen, verwalten und verlassen</h3>
             <p><strong>Teilen</strong> auf der Karte des Clubs verschickt seinen Link über jede App.</p>
             <p><strong>QR anzeigen</strong> im Drei-Punkte-Menü zeigt den Code, den andere vor Ort scannen können.</p>
+            <p><strong>Mit einem Kontakt teilen</strong> im Drei-Punkte-Menü schickt den Club als Karte im Chat an bis zu drei deiner Kontakte. Sie tippen auf <strong>Club-Details ansehen</strong>, um ihn anzuschauen, oder auf <strong>Club beitreten</strong>, um sofort beizutreten.</p>
             <p><strong>Club bearbeiten</strong> und <strong>Club löschen</strong> sind für den Besitzer. Das Löschen entfernt den Club für alle Mitglieder und lässt sich nicht rückgängig machen.</p>
             <p><strong>Club verlassen</strong> nimmt dich von der Mitgliederliste. Kontakte, die du über den Club hinzugefügt hast, bleiben erhalten.</p>
             <p><strong>Club melden</strong> erscheint, wenn du einen Club öffnest, dem du nicht beigetreten bist. Nutze es für Clubs, die dort nichts zu suchen haben.</p>
@@ -286,8 +298,19 @@
             <ol><li>Öffne <strong>Mein Profil</strong> &rarr; tippe auf das Drei-Punkte-Menü &rarr; <strong>Sichern &amp; Wiederherstellen</strong>.</li><li>Tippe auf <strong>Backup</strong>.</li><li>Wähle, wo die <code>.mtcbackup</code>-Datei gespeichert werden soll (Gerätespeicher, Google Drive usw.).</li><li>Lege ein <strong>Passwort</strong> fest und bestätige es &mdash; dein Backup wird mit AES-256-GCM verschlüsselt.</li><li>Aktiviere optional <strong>Nachrichten einschließen</strong>, um deinen gesamten Nachrichtenverlauf zu sichern (Kontakte sind immer enthalten).</li><li>Warte, bis das Backup abgeschlossen ist.</li></ol>
             <h3>Aus einem Backup wiederherstellen</h3>
             <ol><li>Öffne <strong>Sichern &amp; Wiederherstellen</strong>.</li><li>Tippe auf <strong>Wiederherstellen</strong>.</li><li>Wähle deine <code>.mtcbackup</code>-Datei.</li><li>Gib das beim Backup festgelegte Passwort ein.</li><li>Warte, bis die Wiederherstellung abgeschlossen ist. Die App synchronisiert deine Verbindungszugangsdaten automatisch neu.</li></ol>
-            <h3>Auto-Backup</h3>
-            <p>Aktiviere <strong>Auto-Backup</strong> auf dem Bildschirm „Sichern &amp; Wiederherstellen“, um deine App-Daten in die regulären Android-Backups deines Geräts einzuschließen.</p>
+        </section>
+
+        <section class="guide-section" id="clubby">
+            <h2>Clubby, der KI-Support</h2>
+            <p>Clubby ist ein KI-Assistent, der deine Fragen zur Nutzung von MindTheClub beantwortet. Du kannst mit Clubby auch über alles andere chatten. Clubby bleibt aus, bis du ihn einschaltest.</p>
+            <h3 id="clubby-on">Clubby einschalten</h3>
+            <ol><li>Tippe in der Kontaktliste auf das <strong>Einstellungssymbol</strong> in der oberen Leiste, um die <strong>Optionen</strong> zu öffnen.</li><li>Schalte <strong>Clubby, KI-Support</strong> ein.</li><li>Lies, wie der Chat funktioniert, und tippe auf <strong>Aktivieren</strong>.</li></ol>
+            <p>Clubby erscheint jetzt in deiner Kontaktliste. Öffne den Chat und schreib deine Frage in deiner Sprache. Clubby liest nur Text, und die Zahl der Nachrichten pro Tag ist begrenzt.</p>
+            <p>Um Clubby auszublenden, schalte denselben Schalter wieder aus. Deine Unterhaltung bleibt erhalten und ist wieder da, sobald du ihn erneut einschaltest.</p>
+            <h3 id="clubby-privacy">Clubby und deine Privatsphäre</h3>
+            <p>Clubby ist in MindTheClub die Ausnahme: Dieser Chat ist <strong>nicht Peer-to-Peer und nicht Ende-zu-Ende-verschlüsselt</strong>. Deine letzten Nachrichten darin gehen an Cloudflare, wo die KI läuft. Sie werden nach der Antwort nicht gespeichert und nicht zum Trainieren von KI genutzt.</p>
+            <p>Clubby erhält nie deinen Namen, deine Kontakte oder deine MindTheClub-ID und kann deine anderen Chats nicht sehen.</p>
+            <div class="guide-note">Clubby kann Fehler machen. Teile keine sensiblen persönlichen Daten mit Clubby.</div>
         </section>
 
         <section class="guide-section" id="tips">

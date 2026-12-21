@@ -56,6 +56,7 @@
                 <li><a href="#date-navigator">Nawigator dat</a></li>
                 <li><a href="#delivery-status">Status dostarczenia</a></li>
                 <li><a href="#typing-indicators">Wskaźnik pisania</a></li>
+                <li><a href="#disappearing">Znikające wiadomości</a></li>
                 <li><a href="#sharing-to-app">Udostępnianie do MindTheClub</a></li>
                 <li><a href="#bluetooth">Wiadomości przez Bluetooth</a></li>
                 <li><a href="#calls">Rozmowy głosowe i wideo</a></li>
@@ -72,6 +73,7 @@
                 <li><a href="#manage-club">Udostępnianie, zarządzanie i opuszczanie</a></li>
                 <li><a href="#contact-management">Zarządzanie kontaktami</a></li>
                 <li><a href="#backup-restore">Kopia zapasowa</a></li>
+                <li><a href="#clubby">Clubby, wsparcie AI</a></li>
                 <li><a href="#tips">Wskazówki</a></li>
             </ul>
             <div class="back-link-container" style="margin-top: 24px;">
@@ -189,6 +191,15 @@
             <ol><li><strong>Oczekująca</strong> &mdash; Wiadomość jest w kolejce i czeka na dostarczenie.</li><li><strong>Wysłana</strong> &mdash; Wiadomość została nadana.</li><li><strong>Dostarczona</strong> &mdash; Urządzenie odbiorcy otrzymało wiadomość.</li><li><strong>Wyświetlona</strong> &mdash; Odbiorca otworzył czat i zobaczył wiadomość.</li></ol>
             <h3 id="typing-indicators">Wskaźnik pisania</h3>
             <p>Gdy Twój kontakt pisze, na dole czatu zobaczysz wskaźnik pisania. Działa to zarówno w rozmowach jeden na jeden, jak i grupowych.</p>
+            <h3 id="disappearing">Znikające wiadomości</h3>
+            <p>Włącz je w czacie, a każda nowa wiadomość sama usunie się ze wszystkich telefonów w tym czacie po upływie wybranego czasu.</p>
+            <ol><li>Otwórz czat i dotknij menu z trzema kropkami.</li><li>Dotknij <strong>Znikające wiadomości</strong>.</li><li>Wybierz <strong>24 godziny</strong>, <strong>7 dni</strong> lub <strong>90 dni</strong>. <strong>Wyłączone</strong> ponownie wyłącza funkcję.</li><li>Dotknij <strong>Zapisz</strong>. Wiersz w czacie informuje wszystkich o zmianie.</li></ol>
+            <p><strong>Co znika:</strong> Wszystko, co zostanie wysłane po włączeniu: tekst, zdjęcia, filmy, wiadomości głosowe i pliki. Wiadomości, które już są w czacie, zostają.</p>
+            <p><strong>Kiedy:</strong> Czas liczy się od wysłania wiadomości, a nie od jej przeczytania, więc znika też wiadomość nieprzeczytana.</p>
+            <p><strong>Kto może to zmienić:</strong> W czacie dwuosobowym każda z osób. W grupie tylko administratorzy.</p>
+            <p><strong>Zdjęcia, filmy i pliki:</strong> Te, które otrzymujesz w takich czatach, zostają w aplikacji i nie trafiają do galerii telefonu. Znikające wiadomości nie są też zapisywane w kopii zapasowej.</p>
+            <p><strong>Gdzie to nie działa:</strong> W czatach z Clubbym i zespołem MindTheClub oraz w „Notatce do siebie”.</p>
+            <div class="guide-note">Zanim czas upłynie, każdy w czacie może jeszcze zapisać wiadomość, przekazać ją dalej lub zrobić zrzut ekranu. Wszyscy muszą też mieć aktualną wersję MindTheClub: starsze wersje zachowują wiadomości.</div>
         </section>
 
         <section class="guide-section" id="sharing-to-app">
@@ -259,6 +270,7 @@
             <h3 id="manage-club">Udostępnianie, zarządzanie i opuszczanie</h3>
             <p><strong>Udostępnij</strong> na karcie klubu wysyła jego link przez dowolną aplikację.</p>
             <p><strong>Pokaż kod QR</strong> w menu z trzema kropkami pokazuje kod do zeskanowania na miejscu.</p>
+            <p><strong>Udostępnij kontaktowi</strong> w menu z trzema kropkami wysyła klub jako kartę w czacie do maksymalnie trzech Twoich kontaktów. Dotykają <strong>Zobacz szczegóły klubu</strong>, aby go obejrzeć, albo <strong>Dołącz do klubu</strong>, aby od razu dołączyć.</p>
             <p><strong>Edytuj klub</strong> i <strong>Usuń klub</strong> są dla właściciela. Usunięcie klubu dotyczy wszystkich członków i nie można go cofnąć.</p>
             <p><strong>Opuść klub</strong> usuwa Cię z listy członków. Kontakty dodane przez klub pozostaną w Twoich kontaktach.</p>
             <p><strong>Zgłoś klub</strong> pojawia się, gdy otworzysz klub, do którego nie należysz. Użyj tej opcji wobec klubów, których nie powinno tam być.</p>
@@ -286,8 +298,19 @@
             <ol><li>Otwórz <strong>Mój profil</strong> &rarr; dotknij menu z trzema kropkami &rarr; <strong>Kopia zapasowa i przywracanie</strong>.</li><li>Dotknij <strong>Kopia zapasowa</strong>.</li><li>Wybierz, gdzie zapisać plik <code>.mtcbackup</code> (pamięć urządzenia, Google Drive itd.).</li><li>Ustaw i potwierdź <strong>hasło</strong> &mdash; Twoja kopia jest szyfrowana AES-256-GCM.</li><li>Opcjonalnie zaznacz <strong>Dołącz wiadomości</strong>, aby zapisać pełną historię wiadomości (kontakty są zawsze uwzględniane).</li><li>Poczekaj na zakończenie tworzenia kopii.</li></ol>
             <h3>Przywracanie z kopii zapasowej</h3>
             <ol><li>Otwórz <strong>Kopia zapasowa i przywracanie</strong>.</li><li>Dotknij <strong>Przywróć</strong>.</li><li>Wybierz swój plik <code>.mtcbackup</code>.</li><li>Wpisz hasło ustawione przy tworzeniu kopii.</li><li>Poczekaj na zakończenie przywracania. Aplikacja automatycznie synchronizuje ponownie Twoje poświadczenia połączenia.</li></ol>
-            <h3>Automatyczna kopia zapasowa</h3>
-            <p>Włącz <strong>Automatyczną kopię zapasową</strong> na ekranie kopii zapasowej, aby dołączyć dane aplikacji do regularnych kopii zapasowych Androida na Twoim urządzeniu.</p>
+        </section>
+
+        <section class="guide-section" id="clubby">
+            <h2>Clubby, wsparcie AI</h2>
+            <p>Clubby to asystent AI, który odpowiada na Twoje pytania o korzystanie z MindTheClub. Możesz też porozmawiać z nim na każdy inny temat. Pozostaje wyłączony, dopóki go nie włączysz.</p>
+            <h3 id="clubby-on">Włączanie Clubby'ego</h3>
+            <ol><li>Na liście kontaktów dotknij <strong>ikony ustawień</strong> na górnym pasku, aby otworzyć <strong>Opcje</strong>.</li><li>Włącz <strong>Clubby, wsparcie AI</strong>.</li><li>Przeczytaj, jak działa czat, a potem dotknij <strong>Włącz</strong>.</li></ol>
+            <p>Clubby pojawi się na Twojej liście kontaktów. Otwórz czat i napisz pytanie w swoim języku. Clubby czyta tylko tekst, a liczba wiadomości na dzień jest ograniczona.</p>
+            <p>Aby ukryć Clubby'ego, wyłącz ten sam przełącznik. Rozmowa zostaje zachowana i wraca, gdy włączysz go ponownie.</p>
+            <h3 id="clubby-privacy">Clubby a Twoja prywatność</h3>
+            <p>Clubby jest w MindTheClub wyjątkiem: ten czat <strong>nie jest peer-to-peer i nie jest szyfrowany end-to-end</strong>. Twoje ostatnie wiadomości z tego czatu trafiają do Cloudflare, gdzie działa AI. Nie są przechowywane po odpowiedzi ani używane do trenowania AI.</p>
+            <p>Clubby nigdy nie otrzymuje Twojego imienia, kontaktów ani identyfikatora MindTheClub i nie widzi Twoich innych czatów.</p>
+            <div class="guide-note">Clubby może się mylić. Nie udostępniaj mu wrażliwych danych osobowych.</div>
         </section>
 
         <section class="guide-section" id="tips">
